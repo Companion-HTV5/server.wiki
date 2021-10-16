@@ -39,7 +39,7 @@ password: "12345678"
 ```
 notes:
 - returns success message or error message in json format
-- success message: {success: "User validated"}
+- success message: {success: "User validated", data: <user object>}
 - error message: {error: "User not found"}
 
 ***
