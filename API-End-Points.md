@@ -2,6 +2,7 @@ Documentation about the API end points which it provides
 
 ***
 
+## Create User
 `POST /api/v1/users`
 create a new user and store the user in the database
 
@@ -22,6 +23,7 @@ notes:
 
 ***
 
+## Check existence of user
 `POST /api/v1/user/validate`
 check to see if a user exists in the database
 
