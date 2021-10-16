@@ -27,7 +27,7 @@ notes:
 ***
 
 ## validate user credentials (COMPLETE)
-`GET /api/v1/user/validate`
+`POST /api/v1/user/validate`
 check to see if a user exists in the database
 
 ### body schema:
