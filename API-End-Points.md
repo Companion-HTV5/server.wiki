@@ -1,1 +1,1 @@
-Welcome to the server wiki!
+Documentation about the API end points which it provides
