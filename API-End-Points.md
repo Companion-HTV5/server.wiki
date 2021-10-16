@@ -74,7 +74,7 @@ notes:
 
 *** 
 
-## patch a log to a user's log array ()
+## patch a log to a user's log array (COMPLETE)
 `PATCH /api/v1/:user/logs`
 
 ### body schema:
