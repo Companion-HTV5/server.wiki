@@ -51,3 +51,37 @@ gets a list of all users from the database
 notes:
 - empty body
 - returns a list of json data
+
+***
+
+## check if a user exists (COMPLETE)
+`GET /api/v1/users/:user`
+gets a user object or an error message
+
+notes:
+- :user is an email
+- empty body
+
+*** 
+
+## get user's logs (COMPLETE)
+`GET /api/v1/:user/logs`
+gets all the logs that the user created
+
+notes:
+- :user is an email
+- empty body
+
+*** 
+
+## patch a log to a user's log array ()
+`PATCH /api/v1/:user/logs`
+
+notes:
+- :user is an email
+
+### body schema:
+```
+data = {
+}
+```
