@@ -26,7 +26,7 @@ notes:
 
 ***
 
-## Check existence of user
+## validate user credentials (COMPLETE)
 `GET /api/v1/user/validate`
 check to see if a user exists in the database
 
