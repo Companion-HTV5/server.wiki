@@ -41,3 +41,13 @@ notes:
 - returns success message or error message in json format
 - success message: {success: "User validated"}
 - error message: {error: "User not found"}
+
+***
+
+## get all users from database (COMPLETE)
+`GET /api/v1/users`
+gets a list of all users from the database
+
+notes:
+- empty body
+- returns a list of json data
