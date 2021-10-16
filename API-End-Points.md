@@ -2,7 +2,7 @@ Documentation about the API end points which it provides
 
 ***
 
-## Create User
+## Create User (COMPLETE)
 `POST /api/v1/users`
 create a new user and store the user in the database
 
@@ -20,11 +20,14 @@ logs: []
 notes: 
 - logs must be empty at first when creating the user
 - signup a user
+- returns success message or error message in json format
+- success message: {success: "User validated"}
+- error message: {error: "User not found"}
 
 ***
 
 ## Check existence of user
-`POST /api/v1/user/validate`
+`GET /api/v1/user/validate`
 check to see if a user exists in the database
 
 ### body schema:
