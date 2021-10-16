@@ -77,11 +77,14 @@ notes:
 ## patch a log to a user's log array ()
 `PATCH /api/v1/:user/logs`
 
-notes:
-- :user is an email
-
 ### body schema:
 ```
 data = {
+message: "I had an amazing day today!",
+mood: "happy"
 }
+
+notes:
+- :user is an email
+- date is already handled during the request
 ```
