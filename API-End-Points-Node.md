@@ -1,6 +1,6 @@
 `GET /api/v1/users/:_id` search for a particular user from DB using the user _id
 ***
-`POST /api/v1/user` get the id of a user with the `body={email: "emailGoes@here.com"}`
+`POST /api/v1/user` get the id of a user with the `body={email}`
 ***
 `POST /api/v1/users` create a new user when the user sign's up `body={email, password, firstName, lastName, logs: []}`
 ***
